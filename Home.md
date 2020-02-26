@@ -1,1 +1,3 @@
+# Types
 
+  - [CharacterEncodingDetector](CharacterEncodingDetector)
